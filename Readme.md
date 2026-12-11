@@ -186,10 +186,12 @@ If implemented, document the project's PostgreSQL views, indexes, functions or s
 
 Add the names and student details of all project group members here.
 
-- Group member 1:
-- Group member 2:
-- Group member 3:
-- Group member 4:
+- Ameynor S Kamara
+- Ibrahim Sorie Kamara
+- Maria Williams
+- Alpha Abubakarr Leigh
+- Jemimah Tolno
+
 
 ## 15. Repository Information
 
